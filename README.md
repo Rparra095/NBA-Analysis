@@ -97,17 +97,17 @@ Our project includes 12 analytical queries covering:
 
 ### Blueprint for Winning Basketball
 
-![Blueprint for Winning Basketball](Visualizations/Q4_Blueprint_for_Winning_Basketball.png)
+![Blueprint for Winning Basketball](https://github.com/Rparra095/NBA-Analysis/blob/main/Visualizations/Q4%20-%20WInning%20Factors.png)
 
 Shooting efficiency had the strongest association with winning NBA games. Interestingly, offensive rebounds were the only statistical advantage associated with a winning percentage below 50%.
 
 ### Comeback Efficiency
 
-![Comeback Efficiency](Visualizations/Q9_Comeback_Efficiency.png)
+![Comeback Efficiency](https://github.com/Rparra095/NBA-Analysis/blob/main/Visualizations/Q9%20-%20Comeback%20Efficiency.png)
 
 The Golden State Warriors had the highest comeback winning percentage at 38.27%. Our analysis also showed that teams facing smaller average halftime deficits generally had greater comeback success.
 
-[View all visualizations](Visualizations/)
+[View all visualizations](https://github.com/Rparra095/NBA-Analysis/tree/main/Visualizations)
 
 ---
 

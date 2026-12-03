@@ -56,7 +56,6 @@ We created 12 analytical queries, a SQL view, a stored procedure and four Excel 
 - T-SQL (SQL Server)
 - Visual Studio Code
 - Microsoft Excel and Power Query
-- DBCode
 - GitHub
 - Microsoft PowerPoint
 
